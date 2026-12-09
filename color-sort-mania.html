@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Color Sort Mania – Download</title>
+<meta name="description" content="Color Sort Mania is a free offline color sorting puzzle with four modes. Download the Android app.">
+<style>
+:root{
+  --ink:#1B1F4B; --paper:#F6F4FF; --card:#FFFFFF; --line:#DAD6F2;
+  --blue:#3B6CF5; --coral:#FF4D6A; --mint:#22C3A6; --sun:#FFC83D; --muted:#5A5F8C;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark){
+  :root{--ink:#F1F0FF; --paper:#141638; --card:#1E2152; --line:#343A7A; --muted:#A9ADDB;}
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{
+  background:var(--paper); color:var(--ink);
+  font-family:ui-rounded,"SF Pro Rounded","Segoe UI",system-ui,Roboto,"Noto Sans",sans-serif;
+  line-height:1.55; padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);
+}
+main{max-width:720px; margin:0 auto; padding:28px 20px 56px}
+h1{font-size:clamp(2.2rem,9vw,3.6rem); line-height:1.02; margin:18px 0 10px; font-weight:900; letter-spacing:-.02em}
+h2{font-size:1.25rem; margin:36px 0 10px; font-weight:800}
+p{margin:0 0 12px; max-width:62ch}
+.muted{color:var(--muted)}
+
+.tubes{display:flex; gap:12px; justify-content:center; align-items:flex-end; padding:22px 0 6px}
+.tube{width:46px; height:176px; border:3px solid var(--line); border-top-color:transparent; border-radius:0 0 24px 24px;
+  display:flex; flex-direction:column-reverse; gap:4px; padding:5px; background:rgba(127,127,200,.08)}
+.tube.empty{height:176px}
+.ball{width:100%; aspect-ratio:1; border-radius:50%;
+  background:radial-gradient(circle at 32% 28%, #fff9 0 14%, transparent 15%), var(--c);
+  box-shadow:inset -4px -5px 8px rgba(0,0,0,.22)}
+
+.actions{display:flex; flex-wrap:wrap; gap:12px; margin:22px 0 8px}
+.btn{display:inline-flex; align-items:center; justify-content:center; min-height:54px; padding:0 26px;
+  border-radius:16px; font-weight:800; font-size:1.05rem; text-decoration:none;
+  transition:transform .12s ease}
+.btn:active{transform:translateY(2px)}
+.btn.primary{background:var(--sun); color:#2A1D00; box-shadow:0 5px 0 #C98F00}
+.btn.primary:active{box-shadow:0 3px 0 #C98F00}
+.btn.off{background:transparent; color:var(--muted); border:2px dashed var(--line); cursor:not-allowed}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--blue); outline-offset:3px}
+
+.modes{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; padding:0; margin:0; list-style:none}
+.modes li{background:var(--card); border:2px solid var(--line); border-left:8px solid var(--c); border-radius:14px; padding:12px 14px}
+.modes b{display:block}
+.modes span{color:var(--muted); font-size:.92rem}
+
+.steps{padding-left:1.2em; margin:0}
+.steps li{margin:0 0 8px; max-width:62ch}
+.note{background:var(--card); border:2px solid var(--line); border-radius:14px; padding:14px 16px; margin-top:18px}
+footer{margin-top:40px; color:var(--muted); font-size:.92rem}
+footer a{color:inherit}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <div class="tubes" aria-hidden="true">
+    <div class="tube"><div class="ball" style="--c:#FF3B5C"></div><div class="ball" style="--c:#3B82F6"></div><div class="ball" style="--c:#FFD60A"></div></div>
+    <div class="tube"><div class="ball" style="--c:#22C55E"></div><div class="ball" style="--c:#FF3B5C"></div><div class="ball" style="--c:#A855F7"></div></div>
+    <div class="tube"><div class="ball" style="--c:#3B82F6"></div><div class="ball" style="--c:#FFD60A"></div><div class="ball" style="--c:#22C55E"></div></div>
+    <div class="tube empty"></div>
+  </div>
+
+  <h1>Color Sort Mania</h1>
+  <p>Sort the colors until every tube holds just one. A free puzzle with four ways to play, and it works with no internet connection.</p>
+
+  <div class="actions">
+    <a class="btn primary" href="color-sort-mania.apk" download>Download for Android</a>
+    <span class="btn off" aria-disabled="true">Google Play: coming soon</span>
+  </div>
+  <p class="muted">Free. Android phones and tablets.</p>
+
+  <h2>Four modes</h2>
+  <ul class="modes">
+    <li style="--c:#3B82F6"><b>Classic Ball</b><span>Stack matching spheres</span></li>
+    <li style="--c:#14B8A6"><b>Water Sort</b><span>Pour vibrant liquids</span></li>
+    <li style="--c:#A855F7"><b>Mystery Sort</b><span>Reveal hidden layers</span></li>
+    <li style="--c:#FF8A00"><b>Time Rush</b><span>Beat the clock</span></li>
+  </ul>
+
+  <h2>How to install</h2>
+  <ol class="steps">
+    <li>Tap <b>Download for Android</b> and open the file when it finishes.</li>
+    <li>If your phone asks, allow installs from this browser or file manager.</li>
+    <li>Tap <b>Install</b>, then open <b>Color Sort Mania</b>.</li>
+  </ol>
+
+  <div class="note">
+    <b>Already have the game?</b> If you installed it from Google Play, update it there. If you installed it from this page or another site, download the new file here and install it over the old one. Your progress stays.
+  </div>
+
+  <footer>
+    <a href="privacy.html">Privacy policy</a>
+  </footer>
+</main>
+</body>
+</html>
